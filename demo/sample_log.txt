@@ -1,0 +1,10 @@
+2024-01-15 10:23:45 ERROR: Failed to process user data
+Traceback (most recent call last):
+  File "utils.py", line 19, in process_data
+    result = data['value'] / data['count']
+ZeroDivisionError: division by zero
+  File "api.py", line 21, in handle_request
+    processed = process_data(user_data)
+  File "main.py", line 16, in main
+    response = handle_request(request)
+
